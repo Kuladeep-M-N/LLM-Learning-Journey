@@ -45,6 +45,6 @@ Python · Git & GitHub · Ollama · Hugging Face · LangChain · OpenAI API
 
 📬 Connect
 
-🌐 GitHub Profile
+🌐 [GitHub Profile](https://github.com/Kuladeep-M-N)
 
 🔥 “Step by step, project by project — becoming an AI engineer.”
